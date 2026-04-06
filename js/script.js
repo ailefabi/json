@@ -7,7 +7,6 @@ function cargarPerros() {
 
       const razas = data.message;
 
-      // recorrer las razas
       for (let raza in razas) {
         const subrazas = razas[raza];
 
